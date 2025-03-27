@@ -79,9 +79,17 @@
                 ps.toml
                 (ps.callPackage ./support/manifest/pyalpm.nix { })
               ]);
+              haskell_env = with pkgs; [
+                ghc
+                cabal-install
+                haskell-language-server
+                zlib.dev
+                libsodium
+              ];
             in
             [
               pyenv
+              haskell_env
               pkgs.nixfmt-tree
             ];
         };
