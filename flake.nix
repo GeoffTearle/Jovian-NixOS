@@ -59,6 +59,7 @@
 
           # package set with lots of things we should not autobuild
           "linuxPackages"
+          "decky-plugins"
 
           # has a separate CI job
           "docs"

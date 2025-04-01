@@ -155,5 +155,6 @@ in
       ) { };
     };
     update-decky-plugins = self.callPackage ./support/update-decky-plugins { };
+    decky-plugins = self.callPackage ./pkgs/decky-plugins { };
   });
 }
