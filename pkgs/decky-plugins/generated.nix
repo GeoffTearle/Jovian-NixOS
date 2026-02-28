@@ -2,9 +2,9 @@
   {
     "xr_gaming" = buildDeckyPlugin {
       name = "XR Gaming";
-      version = "1.0.2";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/714b7264b0ef6d7f3b663f20601920d365c58d0e514a776955440c6c11361dfb.zip";
-      download_hash = "1yqx6q8nq324amlpfjji1s6warfk40cn081zcqxpyvggn1j74jvi";
+      version = "1.6.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b73c6b697b4f588b789d1d77be27e46512d4aa133df43128bbeafc48b1905892.zip";
+      download_hash = "14jqj2qliz7apcl33x1x2fmd84k5whkvwxqxkmw8nn2ggdlnng5p";
       meta = with lib;
       {
         description = "Virtual display, VR-Lite, and Follow modes for supported XR glasses";
@@ -24,9 +24,9 @@
     };
     "css_loader" = buildDeckyPlugin {
       name = "CSS Loader";
-      version = "2.1.2";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1a1e8f4dded8494febe56df16429ef5bba1e5b8feb3fd989d5808fbef0d71350.zip";
-      download_hash = "0l0kszqbx3w0sn4xjgzbixdixfjvxwln9wbdwpmlyjfqvr6qy7hs";
+      version = "2.1.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231.zip";
+      download_hash = "0cf2gdlk34j1i2msfpq3w52abz758w0hnvh5dn7410mgfh9szglr";
       meta = with lib;
       {
         description = "Dynamically loads themes developed with CSS into the Steam UI. For more information, visit deckthemes.com.";
@@ -72,9 +72,9 @@
     };
     "pause_games" = buildDeckyPlugin {
       name = "Pause Games";
-      version = "1.0.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b704ef5eb477415eeaab90c7e1d4cda524b061be211e8ec4885a60b995fd5503.zip";
-      download_hash = "00smznavjq2si328w7i1prhv0955rpaf3iwhmgm5whbpnigfy15p";
+      version = "1.0.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62.zip";
+      download_hash = "0qlzy8p120h6bdyjyv4npshyi7mrr0qpf0zxv73akpi5xyqdzvsa";
       meta = with lib;
       {
         description = "Pause/Resume games to redirect resources and even play/stop apps that don't natively have an immediate option to do so.";
@@ -94,9 +94,9 @@
     };
     "protondb_badges" = buildDeckyPlugin {
       name = "ProtonDB Badges";
-      version = "1.1.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3894048d0d9b35342c85d9f50e9e5e4edc00b65e9dfe61d47ec5cf97bfd28da7.zip";
-      download_hash = "19wdsazrgky5gva63zlxbsv01p2fbsg0xxfrhln38dcv1n6h951q";
+      version = "1.3.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/90a3453ac02709cad64096e7539fd8141fa56f99ae3441fc24a4990dc9684358.zip";
+      download_hash = "0n23d34hv6d44ky42d5fk5psa7qlv2gm7rwn83bcl297q0x4b8wh";
       meta = with lib;
       {
         description = "Display tappable ProtonDB badges on your game pages";
@@ -106,9 +106,9 @@
     };
     "audio_loader" = buildDeckyPlugin {
       name = "Audio Loader";
-      version = "1.6.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/0c104f697dc99d54601446495964b407d6b61786e0b029117db3a597d63eeb61.zip";
-      download_hash = "0qgb7vb9g9dkgl8jkc70hqbvdmh7nij5jja62ih597f9gmlly40c";
+      version = "1.6.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/fd5a090c2e2cd4da6723d7bd08937ab31b9f8d4663510431713da531343e303f.zip";
+      download_hash = "0grh7qs3399xf4qh8lb38s6ry6xkga9higfp4dkxmm1c5q60jnpx";
       meta = with lib;
       {
         description = "Replaces Steam UI sound effects with custom sounds and adds music to menus.";
@@ -118,9 +118,9 @@
     };
     "bluetooth" = buildDeckyPlugin {
       name = "Bluetooth";
-      version = "2.3.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/5dfb17176edb7b1699e0d6d336ee0b3b1571d41ee7c7fd3fbbd93c4537d84ef6.zip";
-      download_hash = "1xjfv0vlag6rpczzviz73va7259v1gp3dlynw2cicyyvdqbigysx";
+      version = "3.1.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/f07f7b74f31da15b5e3a8234a3f00faa01365b56b8f496aca7bb79120be7b8a5.zip";
+      download_hash = "19dqww5i4ydvlyn9dx5qardkc0da1zqa6d4279g5p88xyds7nzzh";
       meta = with lib;
       {
         description = "Quickly connect to your already paired bluetooth devices.";
@@ -197,9 +197,9 @@
     };
     "hltb_for_deck" = buildDeckyPlugin {
       name = "HLTB for Deck";
-      version = "2.0.4";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d9ef0a95bc91c110ed94198464e4968f3eec7e16f6eedab8ed75b4294993a8e9.zip";
-      download_hash = "1sd8jd4jkd3mxnwdmvpn2rzfqglgjvj6910rjkni1hcipjahmvyr";
+      version = "2.0.12";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/bd54a23b0b8ec0798aa590e5be236522a593529d7680e77fb888e2971bf3d558.zip";
+      download_hash = "0n6mycdrgql8p1zyg03nkm997992clivxrchln57kh4f1cxs4m5x";
       meta = with lib;
       {
         description = "A plugin to show you game lengths according to How Long To Beat";
@@ -209,9 +209,9 @@
     };
     "autosuspend" = buildDeckyPlugin {
       name = "AutoSuspend";
-      version = "2.1.0-1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1e44054bc201b51e36bb713c786ee339c8fb4c4098479f25a1c7ddd6e6840244.zip";
-      download_hash = "0i02hkkddpf7l4jryiwq816gpj1rwdp7hg3ipcv1xd81q95hai0y";
+      version = "2.2.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/20ceb9aa5327226326531d947e4a7a5318ba78b73f503266996a81877cffa536.zip";
+      download_hash = "0dm5zxy8g0bak5k34l1znxwbl62kg957x50xack668i7afmbkki0";
       meta = with lib;
       {
         description = "Automatically suspend on low power.";
@@ -221,9 +221,9 @@
     };
     "emuchievements" = buildDeckyPlugin {
       name = "Emuchievements";
-      version = "2.0.3";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d9d43e9d0720615d109746a658fbbfd4b0d69e69b7444310e25ad62e415f7980.zip";
-      download_hash = "103rbx0jxmjsw8846i5pd6gddc6lpzxmi9j6jw85sq900yfkxm6r";
+      version = "2.0.5";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/98dcb443e81b9f9011cfe77c69eb659869c8e2df2df8b0a443df66cbfc2f5a89.zip";
+      download_hash = "12as5zycnrnz8fjb1y1dvzichscqcpmnjz77rw8r17qvx11v9p4q";
       meta = with lib;
       {
         description = "Plugin for viewing RetroAchievements progress. Part of the EmuDeck Project";
@@ -233,9 +233,9 @@
     };
     "tunneldeck" = buildDeckyPlugin {
       name = "TunnelDeck";
-      version = "1.0.4";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2698b31e53109b992e16f2e888a371a028a2c2719745261d4379d18bed9ac5c8.zip";
-      download_hash = "1j65kbnqplbr8cfjcicpf71a4a50f6iqis7j2qp9k6qhacgb7616";
+      version = "1.0.6";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9e1794477fe3a21ec7a42a47ed4145306c029f29ee1ec4ca317fd8a31ca24964.zip";
+      download_hash = "0r29l8fa7n3z675c87pf56gh4v1h8m0ysiralk3ix8p3gx3r85wy";
       meta = with lib;
       {
         description = "Enables VPN support within Gaming Mode and activates OpenVPN support for Network Manager.";
@@ -245,9 +245,9 @@
     };
     "autoflatpaks" = buildDeckyPlugin {
       name = "AutoFlatpaks";
-      version = "1.6.7";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b2f447ac727a0591527b78e98d9e246dd1a8e0bced7537841fd3f858538288de.zip";
-      download_hash = "1pl8h99miy6k3y23fxgdpkhailbd4jg8vsbqgd9921bsfan4gx5j";
+      version = "1.6.8";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/344fce82cfb4800caccb4d6c0ec46e1ad6c9594a622d5baa0bb31286baf2d1a5.zip";
+      download_hash = "19fiyax8c4mk1fm5nbb299cwkmhsdv20wv2drfn0r05lry1cwkrl";
       meta = with lib;
       {
         description = "A plugin to manage, notify, and automatically update flatpaks on your steamdeck console";
@@ -263,9 +263,9 @@
     };
     "moondeck" = buildDeckyPlugin {
       name = "MoonDeck";
-      version = "1.9.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/563ef7acb4c72764b5e3a5a620b109e2cb0475ed94d54f8ff5c77e5c77dbedb6.zip";
-      download_hash = "1dpdvdvmqzn7yn7lzmclxmsh9jz216qj19m5wfsn89y7njngfgjn";
+      version = "1.13.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/e43ad27e0ecb0c46076791d453e9ec27ae906752a10bc6269d628cc530ea4e19.zip";
+      download_hash = "06afx8qcb332klkcc2x1a9kr1bi7xklm7m4icw3lc36b1rzd4fp4";
       meta = with lib;
       {
         description = "MoonDeck lets you play any of your Steam games via Moonlight without needing to add them to Sunshine first, providing a similar experience to GeForce GameStream or Steam Remote Play.";
@@ -275,21 +275,21 @@
     };
     "steamgriddb" = buildDeckyPlugin {
       name = "SteamGridDB";
-      version = "1.5.1-loaderv2";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b84f0a3f83b6e5d7cbc0ba9360bde33cfb400cf5f2a5d5c38f44a488e2c91a57.zip";
-      download_hash = "0mqsr7i8i924iz1xb9gjyl641yrwwfyn14xsq35xgrdnhczhlkxq";
+      version = "1.9.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/47f97308170fd28a0709875823b5c6ceade1ee6bbc4afb7b5d8cd2e9ed0c3dc1.zip";
+      download_hash = "1h9x1knykllcbmxznjmwdgpf3bffqssj6n47143qmlhg2w477ya7";
       meta = with lib;
       {
-        description = "Customize your library with user-submitted images or your local files, and apply other tweaks like changing the shape of the recently played game capsule, making them square, and more!";
+        description = "Customize your library with user-submitted images or local files, and other style tweaks like square capsules, uniform sizing, and more!";
         decky_tags = [ "artwork" "sgdb" ];
         platforms = platforms.all;
       };
     };
     "discord_status" = buildDeckyPlugin {
       name = "Discord Status";
-      version = "1.4.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/46f2d487ed329185712b2d51e51ada89254b371cbc4b82e051edbcd5bef7c62a.zip";
-      download_hash = "0an6yyzdbg7da7h84jxw3hvln9c9v8dfal9d5dqqb49jxn3x9wj6";
+      version = "1.5.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/00a45dd919abb6e050685e1e408ce8023b9c4a09d6e91ba528d50aed2a63bf45.zip";
+      download_hash = "0idzccmfs2nm52jipsfn1559qfq2x26407jyd18f1dmb37cmv900";
       meta = with lib;
       {
         description = "Displays current Steam Deck game in Discord";
@@ -342,25 +342,13 @@
     };
     "deckmtp" = buildDeckyPlugin {
       name = "DeckMTP";
-      version = "1.0.4";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/ad0ec3f3e11bc9daaf5e1645d1c9cb2ca7661728670c45bb51306e9723a2a846.zip";
-      download_hash = "0im8l8irfviha6xla33750bnd9rcrg4x2i8nbspxmj8vw7rw63md";
+      version = "1.0.5";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a60cbe438226109a21a3eabf881a73460bfb9d70871b70a1508cfa17e3fed496.zip";
+      download_hash = "15nlzviigylca2hp06w7f2fzn2s6fcd8igzalchrl416h91vw356";
       meta = with lib;
       {
         description = "A plugin that allows your Steam Deck to transfer files to your PC via MTP and USB";
         decky_tags = [ "file-transfer" "media" "root" "utility" ];
-        platforms = platforms.all;
-      };
-    };
-    "decky_recorder" = buildDeckyPlugin {
-      name = "Decky Recorder";
-      version = "0.4.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/299d3c60442b0701db6e8c26b5daa7a88dbd7dd0cfa28012fe734f4def2b5363.zip";
-      download_hash = "0qsk5gplskvkzq9818ngs1yvv3d8lzdba9lcdvdh21rb8ih3r799";
-      meta = with lib;
-      {
-        description = "Record your games with Decky Recorder";
-        decky_tags = [ "Capture" ];
         platforms = platforms.all;
       };
     };
@@ -378,9 +366,9 @@
     };
     "quick_launch" = buildDeckyPlugin {
       name = "Quick Launch";
-      version = "1.2.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/150e77907d8891f577ca9ee267cdf7b962087b815b5ecec9c4997e9f32e0af5e.zip";
-      download_hash = "0pmgw0r9yzlrqk4wwpjvh5xhhqmryz6ngqlyr9vzb4c8gn87f3hm";
+      version = "1.2.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/709746bfe2a7e19bda54b4de0b3f4a311053de10fa58aa070d421dbf92317ede.zip";
+      download_hash = "1pky669by7a21l3sln7s23g5641i98zhppmlakd9pqd7wazld5vh";
       meta = with lib;
       {
         description = "Quickly Launch Non-Steam-Apps from the Quick Access menu without adding them as Shortcuts, or add them to the Steam Library.";
@@ -425,9 +413,9 @@
     };
     "game_theme_music" = buildDeckyPlugin {
       name = "Game Theme Music";
-      version = "1.7.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2a9fced36b3d34bd4bd4bd7963787b486bf39137f9d444632140ab1fe1872de8.zip";
-      download_hash = "1s1dhzhizas045il9m7r6y8z6ss8gdw66ydxsi5vsd1xdg9wx7ra";
+      version = "1.7.1-1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9ce293ab4db212c03c6b96dfbc5e4d92e874d33387463f53223773921f75a80e.zip";
+      download_hash = "03m8flgr4wrp499kyil76g9p9s4j9mgbrpwndcyc04mj9nmr7qlw";
       meta = with lib;
       {
         description = "Play theme songs on your game pages";
@@ -449,9 +437,9 @@
     };
     "mangopeel" = buildDeckyPlugin {
       name = "MangoPeel";
-      version = "0.0.5-1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/c27d0bb14d803595599d9ad23309feccab827b74cd460ce51fc28a51edb16e44.zip";
-      download_hash = "0i3fn7nm32n23zjhqindfixq5ayczq4k7llskmcradc09nqhnzf2";
+      version = "0.0.7";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/71dc21ce5f9f4ee0573bd927e9b444d45dc47327888ca78ed063c7bcc57bfac1.zip";
+      download_hash = "1hgsgg2vriv3s27ag3484xrw8pfl8jsfj9yr7dby0klzbz723p3i";
       meta = with lib;
       {
         description = "A decky plugin for custom performance monitoring style.";
@@ -461,9 +449,9 @@
     };
     "volume_boost" = buildDeckyPlugin {
       name = "Volume Boost";
-      version = "0.0.6";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d408afb057ed5320d2e7436ab9ccea235364f6117c7173df2f66daeb95e06749.zip";
-      download_hash = "0jb7w2aypnk65zgp6wbw27v68lr3xb6bjsj3wz920lzdayqay26l";
+      version = "0.0.7";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2cc576a7f60751306d690268e227df626e59d3733680ced753de4c116629a9cc.zip";
+      download_hash = "1k5955k12k6yagbwx01nfg9mjvk2vwky4s02d5nk0l87yskpdi9c";
       meta = with lib;
       {
         description = "A Decky plugin to boost volume.";
@@ -473,9 +461,9 @@
     };
     "web_browser" = buildDeckyPlugin {
       name = "Web Browser";
-      version = "1.4.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/dce6565123bcde7f43bda7995876c11bb81cc56e38268581c66473b5ec3eb8bd.zip";
-      download_hash = "1gdq7vnbawv4qs0qa9iqdv2irf0vq5v5i6d7pm1pzpmw4d8mdrnw";
+      version = "1.4.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1192864fddc5d72550346b8dff02c21d71f0c40a06ac41c4e67bb6220d267f9d.zip";
+      download_hash = "17bz4q6j5dkvwv243b061b2g0w8xq81gz3bb6i82bmy5vm7qd4hi";
       meta = with lib;
       {
         description = "A web browser with multiple features including tabs!, limited gamepad support, favorites and a multifunction search/url bar.";
@@ -485,21 +473,21 @@
     };
     "deckyfileserver" = buildDeckyPlugin {
       name = "DeckyFileServer";
-      version = "1.0.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3044fc8d8901ae048bd1242207e9cdb0c3c0e02696cbe97055e8acd762eab2aa.zip";
-      download_hash = "1amjx9idgb78amqfkjwn4vhc1hxhrplhf8i4s65h9bh1i66zqi1h";
+      version = "1.2.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7dc2ecdcd05aa415d1ac90afaff28ecb17f77809a2bc7a77aee8e92505b976f0.zip";
+      download_hash = "1w3np42jbsg8mrvpmg5215wgf5ybivrazbwhmk8ib92ss3ffrhkx";
       meta = with lib;
       {
-        description = "Plugin that lets you turn on a web server to browse and download files from your Steam Deck.";
+        description = "A simple on-demand web server that enables remote file browsing, downloads, and uploads via any web browser on the same network.";
         decky_tags = [ "root" ];
         platforms = platforms.all;
       };
     };
     "tabmaster" = buildDeckyPlugin {
       name = "TabMaster";
-      version = "2.8.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/eb74a08f8aa6f89808740424ce0f12670409ce9c15776cd623d3b4e4c9a8f52b.zip";
-      download_hash = "0azmm34y9d6k4gb6qxqmkk70j137287ww904fh49iy56ia7s0x7b";
+      version = "3.1.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/cbbea485a2cf74f96980146fdb5d1266de9fe773316bdb0328be043120748dfd.zip";
+      download_hash = "1zcdfhh3215y501xnsrifgkrzpk629fxnvqlh1lzjx6gla2s9gnb";
       meta = with lib;
       {
         description = "Gives you full control over your Steam library! Support for customizing, adding, and hiding Library Tabs.";
@@ -521,12 +509,12 @@
     };
     "free_loader" = buildDeckyPlugin {
       name = "Free Loader";
-      version = "1.3.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/ce030b03c9638f990cf53657f1fd0ac95d1e1ad70060ac76752f26789d65f639.zip";
-      download_hash = "0fgncnfph9igfmvaqq00swd1wpf91byz2mrnyl69k3v3r41hn0yf";
+      version = "1.6.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/05208aee6f6ba824391d8ddc81b1168b2599a9711e7528cdaa789f6cc710b42a.zip";
+      download_hash = "0aml233nr7vqmb6jhx8yf6lrj9cb2sqq3p4d3lwj9a3bdzp8l805";
       meta = with lib;
       {
-        description = "Notifications for free games on Steam, GOG, and Epic Games!";
+        description = "Notifications for free games on Steam, GOG, Epic Games, and Itch.io!";
         decky_tags = [
           "epic"
           "epic games store"
@@ -534,6 +522,7 @@
           "game"
           "games"
           "gog"
+          "itch.io"
           "library"
           "loader"
           "notifications"
@@ -545,12 +534,12 @@
     };
     "syncthing" = buildDeckyPlugin {
       name = "Syncthing";
-      version = "0.2.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/49c59574b51d2b694c42e00ab8c52b770f0d2f7aaca95dd9ba2c736e43f0280b.zip";
-      download_hash = "02r8y11nwwrcpbcmvadcg8phs3vp5g2vh2p08966jaqxnms9bia9";
+      version = "0.2.7";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/27e47379c280c92253d5533435f57c33b332b215f866d2ac4493daf18ec0d1c4.zip";
+      download_hash = "1i6iq27g3nlk8jnd4rpq2nr35crkgkskad2ksm9j5jc0q9wp7r17";
       meta = with lib;
       {
-        description = "Plugin for managing Syncthing to synchronize files with other devices. Not officially affiliated with the Syncthing project. The 'Syncthing GTK' flatpak must be installed.";
+        description = "Plugin for managing Syncthing to synchronize files with other devices. Not officially affiliated with the Syncthing project.";
         decky_tags = [
           "backup"
           "cloud"
@@ -564,24 +553,24 @@
     };
     "decky_terminal" = buildDeckyPlugin {
       name = "Decky Terminal";
-      version = "0.4.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2e959bf8593ad684390e2a73c43691fe75cd5f1614f022c3cad4f5109840170b.zip";
-      download_hash = "02qp82c11xflrb1j5w0l2rgwsxgyj4vc8wra1qwq9misb7w9p59f";
+      version = "0.5.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7bd8765ca57663a24178b05687acb52c3723518ac9eac1c14419a87904c0a872.zip";
+      download_hash = "0wm8q027ka0r8k0w3sn9i98j6drcnnn8fmmhg10s4qvnlmf7dn3v";
       meta = with lib;
       {
-        description = "A Missing Terminal plugin that turns your Steam Deck into Portable Linux Battlestation.";
+        description = "Your terminal is going places. The decky plugin that adds terminal emulator plugin for \"game mode\"";
         decky_tags = [ "terminal" ];
         platforms = platforms.all;
       };
     };
     "playtime" = buildDeckyPlugin {
       name = "PlayTime";
-      version = "2.0.9";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a1b126a686bdd610fd8dd527592c81dd7f1a3c4da3071733b32cc2f48f74d8f0.zip";
-      download_hash = "1w6qfj7z9hicncrif1x39ly1lzyxh4n5j9ymipyi1mmxhsk2dcd1";
+      version = "3.3.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/724def939c103b37bf66955fe77926e8c2d4810bdeeb6f983d8c8b56296cc749.zip";
+      download_hash = "0jf7dhlmd2wc7nc6zsyy1f0x9hp84rwyfpwmcszkffqhkj9yykbj";
       meta = with lib;
       {
-        description = "Tracks time for Steam and non-Steam games with reports and charts";
+        description = "Track time you spend gaming — whether it's Steam titles or non-Steam games. Daily, weekly, and all-time stats.";
         decky_tags = [ "playtime" "time-tracking" "utility" ];
         platforms = platforms.all;
       };
@@ -600,21 +589,28 @@
     };
     "wine_cellar" = buildDeckyPlugin {
       name = "Wine Cellar";
-      version = "0.1.6";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a400c89e853117e32e2fba77ef1b09d8f3e9e9d073b9af38af7c73ed525cac6d.zip";
-      download_hash = "0vdcbi9fswvwmwwazfbks3lykwyq14dyyxxs5wpf65rihngch054";
+      version = "0.2.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7e077b933c234414d172b5c6d1c804b026bf39fa4e18e6663495a282637031e8.zip";
+      download_hash = "1s1if1iq58lm6ikfc62fz8wvy9mh0k4d3immfb8i8i137j9pn1vy";
       meta = with lib;
       {
         description = "A decky plugin to manage Steam Play compatibility tools";
-        decky_tags = [ "boxtron" "luxtorpeda" "proton" "proton-ge" "wine" ];
+        decky_tags = [
+          "boxtron"
+          "luxtorpeda"
+          "proton"
+          "proton-cachyos"
+          "proton-ge"
+          "wine"
+        ];
         platforms = platforms.all;
       };
     };
     "microsdeck" = buildDeckyPlugin {
       name = "MicroSDeck";
-      version = "0.10.11";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/49efe0879df61e65e08b1c51ddb0f8aed81755f72ad25fd0c125ca21d3936a00.zip";
-      download_hash = "003ajg9j3ji5q785zliayxaign5fz2qdsl8wigh6a7pnkn3y1vs9";
+      version = "0.11.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/adec614a26864f6747245bd78b45c7e4b2fa46200b5e7aa5f55f610d2daad870.zip";
+      download_hash = "0w6qm8nhsqazynjplphb413gmcp4qx2qpmsv4i3nfkw64r563v5d";
       meta = with lib;
       {
         description = "A plugin to manage MicroSD cards.";
@@ -672,21 +668,21 @@
     };
     "cheatdeck" = buildDeckyPlugin {
       name = "CheatDeck";
-      version = "0.4.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/10cef9bfbf87516f614f0b3c6ab5c7bc1c23e011b6ebb81517d33e806e1def8d.zip";
-      download_hash = "13gg3mp80gnk2wavisxn27h2675wqysnlg0b9xhnylc7pyzzkkhh";
+      version = "1.1.6";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/6dfe1f821b0cfe2a61c95e49efd6cb2587d79ff3d1e101e14fa80c12c7f6d89f.zip";
+      download_hash = "17yqyv3i43589zhh3qfiyfgxg1r5rgbfyjayr5hjmzhc3f11zzkd";
       meta = with lib;
       {
-        description = "Launch games with cheat or trainer and manage your launch options.";
+        description = "A launch options manager allows you to run games with cheats and trainers.";
         decky_tags = [ "cheat" "trainer" ];
         platforms = platforms.all;
       };
     };
     "bt_wake_control" = buildDeckyPlugin {
       name = "BT Wake Control";
-      version = "1.1.2";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a015832b6d476666b09536325be23ae3a9caeaeaa0d130795d190ec91a5ac789.zip";
-      download_hash = "12f7b8dcj3hrbmwk1ld0xbmcmag37bi5ncinjnq6crj7dlmq65d0";
+      version = "1.2.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/baed8ba21589fec8cbeff6c31a83f010664ea3bbeac3d8e71d64e9a9f63fd346.zip";
+      download_hash = "0ink7zvaksb43pkxihzapfilwrhhy21imhznxz5wizl92ni8pvds";
       meta = with lib;
       {
         description = "Allows to selectively disable and/or enable Wake-on-Bluetooth capabilities for your Bluetooth devices.";
@@ -696,9 +692,9 @@
     };
     "brightness_bar" = buildDeckyPlugin {
       name = "Brightness Bar";
-      version = "1.0.3";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1f3cefe2d4c75e1042170e6500e38f44a0b5668e183abc5490cdd0ec3910500e.zip";
-      download_hash = "03jh20wyrl6dj1abqfhqirkbb824izih0r8f2x110pn7skifyg0z";
+      version = "1.0.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d7aaf6481a24c32c847aa1cd64cf23ba6fe73c5dc166587a2303494a42ae0486.zip";
+      download_hash = "11h4mr14lj834dx5hrn1blyffvxs4g7n9kd1ga22rhr4394gdanp";
       meta = with lib;
       {
         description = "Displays a customizable brightness bar when the brightness is changed with 'STEAM/QAM + LS up/down' shortcuts.";
@@ -708,9 +704,9 @@
     };
     "decky_notifications" = buildDeckyPlugin {
       name = "Decky Notifications";
-      version = "1.0.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/285ec32de8f18c4d5e614fc5870038cb9754f2d75cba987e5c966846b0c0aa19.zip";
-      download_hash = "06daq2q4cs4nbiz9ifjwszr595yb7008giagc5g4v37ix0nw6pi8";
+      version = "1.0.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3b22dc337209615f91da566ceb968793dc163b2e509de8535fb5d0fc55817312.zip";
+      download_hash = "04kkh5azrl5mbx9yi7ah5qxidp4khybfnv2nva8myq89f8rxq8iv";
       meta = with lib;
       {
         description = "Receive notifications from smartphone using KDE Connect Protocol";
@@ -720,9 +716,9 @@
     };
     "magicblack" = buildDeckyPlugin {
       name = "MagicBlack";
-      version = "1.0.2";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/fcdd8dcce7d07632cd3613f61ad37d4591601f073ebbbaca5eb052c3b40b1d86.zip";
-      download_hash = "11hx1fsc6lmhbv5bmfry0wgn14a5gp9imxhk6v6k4xnhwz68vpgw";
+      version = "2.0.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/21c8fb58749613bbc3cf77d39949a46a14878598685ac75400fceccd5753581e.zip";
+      download_hash = "07jqadbwvv7w01acfnk8k22qf53ali4rklvprz1vn4wnficgpj11";
       meta = with lib;
       {
         description = "Overlays the screen with black color, emulating the screen being turned off on the Steam Deck OLED.";
@@ -732,9 +728,9 @@
     };
     "isthereanydeal_for_deck" = buildDeckyPlugin {
       name = "IsThereAnyDeal for Deck";
-      version = "1.0.3";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/6c0926ae7f1457afe45b1bd4f02599d5d677a5562142d73dc5e5161b859ae9df.zip";
-      download_hash = "1pz9ka2in5p5qlyxfhi1asjpgmnmk4jz1m0vbgjaymqlgyp2c2bc";
+      version = "1.1.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/18e133b2e6203f16fd1ee2ed83b5a90bad34491515bef7ec1c82d525f0bfadef.zip";
+      download_hash = "1vxdpzq2bmc23knggghm2m4k9b8bm6sq7vg23vyicgr0wsr37q8q";
       meta = with lib;
       {
         description = "Shows IsThereAnyDeal data on a game's store page";
@@ -744,21 +740,21 @@
     };
     "magicpods" = buildDeckyPlugin {
       name = "MagicPods";
-      version = "1.0.11";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/cc61ab49ee7f8f3f7b060059bdb8d95154eda06b793e11797ab719d503a3754e.zip";
-      download_hash = "0kkmlc1xa6dpg9wi2gkrdfhfsm2iv6wbsn800rxkz3vzxr4snqfc";
+      version = "2.0.25";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d06db1056c38c1217b502815edf4356681d8312c071f601cc2edb7b6e80998dd.zip";
+      download_hash = "1pcq17lbddzdq8f607q75hqxi0b66psfs598a1xj3h9qdh2v2vfh";
       meta = with lib;
       {
-        description = "Monitor the battery level of your AirPods and Beats. Easily switch between noise cancellation modes and enjoy the magic.";
+        description = "Monitor the battery level of your AirPods, Beats and Galaxy Buds. Easily switch between noise cancellation modes and enjoy the magic.";
         decky_tags = [ "airpods" "battery" "beats" "bluetooth" "headphones" ];
         platforms = platforms.all;
       };
     };
     "junk-store" = buildDeckyPlugin {
       name = "Junk-Store";
-      version = "1.1.8";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/596c09481a48d78926ddd8a1b117ed8158c61b3345741327eb18a1079f8a1307.zip";
-      download_hash = "01qkiaghg88qxcki6x256cdwcn41xlbv38fqvlk8kms83940jv2r";
+      version = "1.1.13";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/f7ad2a0103c85bf308929b2e96ec9aeeb0d76bcc6ae97eb1e4b5f31ffba0cbb1.zip";
+      download_hash = "1cfbl3xizwxmwjqpxsbarimxgc7fkbn9cblvj84g6ny80c0jmbgp";
       meta = with lib;
       {
         description = "Transform your gaming experience with Junk-Store - the ultimate solution for seamlessly integrating non-Steam games into your Steam Deck library. Say goodbye to clunky work arounds and hello to a world of endless gaming possibilities. Get ready to elevate your gaming to the next level with Junk-Store!";
@@ -788,9 +784,9 @@
     };
     "screensaver" = buildDeckyPlugin {
       name = "ScreenSaver";
-      version = "1.1.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/03dae610f1959b5040907af24155f25fc94c3d6f273a30ecb93fc2bec25a4581.zip";
-      download_hash = "10a5bb1bxhizp7n30fi7dwylrjazy9al3wksj10516wmy48fdnh3";
+      version = "1.1.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/5e61f20d53e244c55a0375d6299b16cdb9701c222519c7fecd726f1926091822.zip";
+      download_hash = "08hq14k1jvvjrpzcf69548f71ffd2sdjkmkm0ddcai72ac6z4qay";
       meta = with lib;
       {
         description = "Inhibit screensaver during video playback.";
@@ -836,9 +832,9 @@
     };
     "playcount" = buildDeckyPlugin {
       name = "PlayCount";
-      version = "1.6";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4bdc954f68df1d70ddd87f39085d4e7c0f87ee24689536818ec3ca89b0298d0c.zip";
-      download_hash = "034d56q8kjn3is0kd5b84kp8f3vw9rfhhfbzv3fp07fzd17rbp2b";
+      version = "1.7";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d53d0b406d275312e9b6b586815b622c77a6657dfb75256441ba82337c4039b6.zip";
+      download_hash = "1dir81y370ms85j2axgvgmjscxrcc9dq31mmnvli4lr7dm00ngfm";
       meta = with lib;
       {
         description = "A Steam Deck plugin that shows current player counts for your steam games.";
@@ -853,9 +849,9 @@
     };
     "crosshair" = buildDeckyPlugin {
       name = "Crosshair";
-      version = "1.0.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/49f3afe815e5527d4ff12e2278a5652c6a2efaa342f468fd0c2bb7b3039d1eb8.zip";
-      download_hash = "1f0ykl1v7drb1kynix22lgx2wsiccnjph8ify57pslp52plazws9";
+      version = "1.1.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/19544af369622dac243874de99bc30485d1d8a27241fb05ca299b2d1dd39b2e0.zip";
+      download_hash = "1q5j77fx3clrl9fb07r44y51spa862y9kpkl70jaqbb2d7rllm0r";
       meta = with lib;
       {
         description = "Repurpose the performance overlay into a customizable crosshair.";
@@ -865,9 +861,9 @@
     };
     "deck_settings" = buildDeckyPlugin {
       name = "Deck Settings";
-      version = "1.1.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/865e094fc4b66465cae73930b64cd2df724e722f072a427e9fb821b5912da234.zip";
-      download_hash = "0d525n8va8dqkxz44ah75xr4wwnzs96bcc1rwz56ar5nqi7hjpl6";
+      version = "1.2.6";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/23c2a933a6883e2622f0184c33a76ce4a4e88c0a7dcd730f9bab71b8c3702132.zip";
+      download_hash = "0ci1f31vhwdbkc7p7kbx1a6fi974djkk6k0qy0i2cgl8lqrskhi3";
       meta = with lib;
       {
         description = "Fetch and display community-driven game compatibility, settings, and configuration reports.";
@@ -884,9 +880,9 @@
     };
     "decky_dot_dns" = buildDeckyPlugin {
       name = "Decky DoT DNS";
-      version = "0.0.2";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/0e9ffd3ccc07b12f64541129189fe84184efb9242373d01fbc90395f4d6bfbbc.zip";
-      download_hash = "1g7vdd6myfchphgx0wr34jwyz121x2giha8iaij2zc87rhygv7qf";
+      version = "0.0.5";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/da33cbc0ffdbdc68cd29e841364036bb3b48d327399639ca2137b4e1f604fb1d.zip";
+      download_hash = "07gv0kvf3d1p4753k5ir4z9lhfxv6r03chg8576nip6vzz0cncys";
       meta = with lib;
       {
         description = "A plugin to override the systemd-resolved config from Decky.";
@@ -920,12 +916,12 @@
     };
     "decky-framegen" = buildDeckyPlugin {
       name = "Decky-Framegen";
-      version = "0.9.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/163a42f85f95abd7a51350075017ef53e17c02181304375659bf5e7e98bb920e.zip";
-      download_hash = "03ljpfc7wpmzb5b3f10k3017rqakxwbm01sh2fjxgawmbzw44fhn";
+      version = "0.11.15";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/14015d5a652c78b2041fd9668685573840530c306e414aabc0d3cebf95be0642.zip";
+      download_hash = "0hh6psavzknkq2mllhbf60656h1qay2qcrnr3w2b4y1ccmd5s08l";
       meta = with lib;
       {
-        description = "Allows using FSR for upscaling and frame generation in games with DLSS support. Uses DLSS Enabler and Optiscaler.";
+        description = "This plugin installs and manages OptiScaler, a tool that enhances upscaling and enables frame generation in a range of DirectX 12 games.";
         decky_tags = [ "DLSS" "Framegen" "FSR" "upscaling" ];
         platforms = platforms.all;
       };
@@ -978,9 +974,9 @@
     };
     "xivomega" = buildDeckyPlugin {
       name = "XIVOmega";
-      version = "0.2.1";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/dcc1a6b507c99cf299212e8cf919df92e883ddf3b845f24de5942e50cf2492ca.zip";
-      download_hash = "1jlj4k7m0bllwm6z4idqygfq7s4jvwczk31f46cz57690yssdhfw";
+      version = "1.0.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d2638cd2943eabd2c449234855acc91e92990826cae8516dbb6a624f99b57c81.zip";
+      download_hash = "10bwnnclyqkapdnm3s6a4q49k4hyr6n5aj13972d5aryjk98qqyj";
       meta = with lib;
       {
         description = "Latency Mitigator for the Critically Acclaimed MMORPG Final Fantasy XIV - based on XivMitmLatencyMitigator, XivAlexander and XivMitmDocker.";
@@ -996,9 +992,9 @@
     };
     "decksp" = buildDeckyPlugin {
       name = "DeckSP";
-      version = "1.0.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a45def7332897a3790ba67f0777c9406e34bdfecdddf8a5b9588c151eb8ec915.zip";
-      download_hash = "05f9ivmm3hc8jmdqmpyxxkglpqq6jiy7gw37pa83fyl969ryypd4";
+      version = "1.1.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d6cbedcd64430e1f94a2b12caf936ba270f1ceafe77c6252808ff39c88640b40.zip";
+      download_hash = "0h0bcj49rwwgh1964z77mz7g2w52df9syb5ilaa1y3j3ck6yvjyn";
       meta = with lib;
       {
         description = "Full audio effects DSP. EQ, Reverb and much more. Per-game settings possible.";
@@ -1018,13 +1014,630 @@
     };
     "decky_ludusavi" = buildDeckyPlugin {
       name = "Decky Ludusavi";
-      version = "1.0.0";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/905caa1d314ee2dd0520da831d611e3aba3a183815ef278d2ba0183938400566.zip";
-      download_hash = "0rh580w3j6505f6jgvqm70c3mfis3rhiv0ys402xvqjf64fslp4h";
+      version = "1.2.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/8a69f45aadce763406b5c27bfef194761006d5e01c5e8841badeb13a27dd0d88.zip";
+      download_hash = "120dvlkkmcfyp90qhphww3ahc43njkqzwyy2nl338xnfmmdg8sca";
       meta = with lib;
       {
         description = "Ludusavi for Decky. Backup, restore, and keep multiple versions of your save files with ease! Requires Ludusavi installation on the device.";
         decky_tags = [ "backup" "cloud" "ludusavi" "sync" ];
+        platforms = platforms.all;
+      };
+    };
+    "game_sync" = buildDeckyPlugin {
+      name = "Game Sync";
+      version = "1.1.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d0eba28f4b09780fff31ecd23bf260c2efd3dd8f58606f8658410e84e0f0dfd7.zip";
+      download_hash = "1myzy3h883j1b236yq2qizfx7vy2c3r3plpc67zhyy099f7s5syh";
+      meta = with lib;
+      {
+        description = "A fork of Decky Cloud Save that manages cloud saves and mods for games";
+        decky_tags = [ "backup" "cloud" "rclone" ];
+        platforms = platforms.all;
+      };
+    };
+    "wifi_locker" = buildDeckyPlugin {
+      name = "WiFi Locker";
+      version = "1.0.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4d892785ea5ebdc61e0584eb6c2a594344efd3ce657bbd1f000ba54971a080b6.zip";
+      download_hash = "1dl0l1qlk98b00gvsyv5rv9yyi23b4m6rsw40lgcdgayxa2jg2ad";
+      meta = with lib;
+      {
+        description = "Lock WiFi to a specific access point to prevent background scanning.";
+        decky_tags = [ "network" "root" "wifi" ];
+        platforms = platforms.all;
+      };
+    };
+    "letmereshade" = buildDeckyPlugin {
+      name = "LetMeReShade";
+      version = "1.8";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/ae9cf06bb59aa5694409503828d341ae635bde5429a77c766b7256156c1ccc4f.zip";
+      download_hash = "0kyc3in1amkjddv7r9r9akg5nqxf879jhf2h1526k9csnmmz175f";
+      meta = with lib;
+      {
+        description = "ReShade plugin for Steam Deck - Enhanced version with improved shader and game management.";
+        decky_tags = [ "graphics" "presets" "reshade" "shaders" ];
+        platforms = platforms.all;
+      };
+    };
+    "decky_sunshine" = buildDeckyPlugin {
+      name = "Decky Sunshine";
+      version = "2025.10.27-dddf365";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/335285d75df623492a04bb1955f6f802075623de985f426d9baaaf0b100ed437.zip";
+      download_hash = "0dyl1q80pbxakdnl4pwqvqimc1q2z3v5a6dv0hm4j8znbpbqalik";
+      meta = with lib;
+      {
+        description = "Stream your Steam Deck screen to another device with minimal effort.";
+        decky_tags = [ "moonlight" "root" "server" "streaming" "sunshine" ];
+        platforms = platforms.all;
+      };
+    };
+    "huesync" = buildDeckyPlugin {
+      name = "HueSync";
+      version = "3.8.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/96f8400be987d0a080e399eb108f773108eb662fe4875fcb95009dd265c1fb9c.zip";
+      download_hash = "177vq5jx5780jp5mz1z45xkfn21ify7i1swrwf0a1l47x45l1y4n";
+      meta = with lib;
+      {
+        description = "LED controller for non-Steam Deck gaming handhelds running SteamOS.";
+        decky_tags = [ "root" ];
+        platforms = platforms.all;
+      };
+    };
+    "muradeck" = buildDeckyPlugin {
+      name = "MuraDeck";
+      version = "2.1.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7957de906e9b6721631fc0cd9a48e9524c1d7bb4371dfb183c391dfdf6d416d4.zip";
+      download_hash = "1m0nskvgs79r7hcgn79pnixisk2jx549mkf03xij2rwvds8dwmvr";
+      meta = with lib;
+      {
+        description = "Adaptive mura correction, gamma correction, and dithering to fix mura effect ONLY FOR defective Samsung Panel for Steam Deck OLED.";
+        decky_tags = [
+          "mura"
+          "mura-correction"
+          "mura-deck"
+          "muradeck"
+          "mura-fix"
+          "oled"
+          "samsung"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "dimmer_deck" = buildDeckyPlugin {
+      name = "Dimmer Deck";
+      version = "0.0.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/cb4d9091e0e28277c9e79625323f0898481cb5590d0a7ab58f4d80696225a4fc.zip";
+      download_hash = "1z544mi6k02diyspl2hdb6siqj4q10zk49cnwz4pg0p2w28r0kfb";
+      meta = with lib;
+      {
+        description = "Make your brightness even dimmer.";
+        decky_tags = [ "brightness" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "music_control" = buildDeckyPlugin {
+      name = "Music Control";
+      version = "1.1.7";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3f56a3f56034b277ea74a2c37cc84133b69e382aa6bcb0b43876776aac737ed9.zip";
+      download_hash = "1nbyffn6lxvn72sb1g5658w9xdik8747rhx2fkm7gcilc3ss6miz";
+      meta = with lib;
+      {
+        description = "Quick access for media player controls in game mode.";
+        decky_tags = [ "media" "mpris" "music" ];
+        platforms = platforms.all;
+      };
+    };
+    "better_keyboard" = buildDeckyPlugin {
+      name = "Better Keyboard";
+      version = "0.3.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/8e065d37b5c9d7f37203cb2ec9bc6cb54c136b901c998650c7c6ffb30aee8d46.zip";
+      download_hash = "0ildxq5b7zy6qx88d68wj1mi6k5mdjycjbnb0drg7my9nlvms1lf";
+      meta = with lib;
+      {
+        description = "Better experience for physical keyboard users.";
+        decky_tags = [ "keyboard" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "decky_lsfg-vk" = buildDeckyPlugin {
+      name = "Decky LSFG-VK";
+      version = "0.12.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/ec59fc8aceb4e1abe2066b3a0707ed6313cabc4421b7c17765397903e2f8fd26.zip";
+      download_hash = "09pxz3i06y9rcmvw3dr18jycl4v3xl3hffkb0viapqdlrs5gqngc";
+      meta = with lib;
+      {
+        description = "Enable lossless scaling frame generation on the Steam Deck using lsfg-vk compatibility layer.";
+        decky_tags = [
+          "framegen"
+          "installer"
+          "lossless"
+          "lsfg"
+          "scaling"
+          "vulkan"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "network_sentinel" = buildDeckyPlugin {
+      name = "Network Sentinel";
+      version = "1.0.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d3e07f40a0c800e72d15594e03c8c61e9bf3092524a578a0260520e735b971a5.zip";
+      download_hash = "19bip4syf8054sh7i9944l4z76qyqv406kjr2lnyf068l107zq6k";
+      meta = with lib;
+      {
+        description = "Monitor network quality and track connection performance with live ping display, latency graphs, and network history tracking.";
+        decky_tags = [ "gaming" "monitoring" "network" "performance" ];
+        platforms = platforms.all;
+      };
+    };
+    "decky_clash" = buildDeckyPlugin {
+      name = "Decky Clash";
+      version = "1.3.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2b96cc96ad3780a51fa794c250e821e15b3716851f4c96cb3d0a1e2f38890424.zip";
+      download_hash = "0904i4w2y7ha7p5rck0zhlb3fnz147l51hlllwgsb01pmnbcr5ib";
+      meta = with lib;
+      {
+        description = "Light-weight Clash/Mihomo proxy client for Steam OS.";
+        decky_tags = [ "network" "root" ];
+        platforms = platforms.all;
+      };
+    };
+    "muon" = buildDeckyPlugin {
+      name = "Muon";
+      version = "0.2.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a7659c79b74110476cc4458cb10530cdcb2539fa11bc8c759038a080eaa81049.zip";
+      download_hash = "0j8hm3m8181qj1sqrg0iz8wjbjyd602v3325qin4f421nxwrqrd7";
+      meta = with lib;
+      {
+        description = "Ad-hoc WiFi networking plugin for Decky.";
+        decky_tags = [ "adhoc" "multiplayer" "p2p" "root" "wifi" ];
+        platforms = platforms.all;
+      };
+    };
+    "deckyparty_file_manager" = buildDeckyPlugin {
+      name = "DeckyParty File Manager";
+      version = "1.0.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/193fb3aa0446fbc3c6bae0ae15700b5f04acebfa917b8e1791988c6ce832dddf.zip";
+      download_hash = "1pyx6bl6r34qj4bqwywizbmsq12z1dq1bbp0pb3c7ys60jmb6gqr";
+      meta = with lib;
+      {
+        description = "Manage the deck's filesystem from a web browser via Copyparty!";
+        decky_tags = [
+          "control"
+          "files"
+          "fileserver"
+          "management"
+          "utility"
+          "web"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "speed_test" = buildDeckyPlugin {
+      name = "Speed Test";
+      version = "1.0.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/8b1ee429aece9330b83ea3fc2e7e27d007ac61a737169f20bda3f1a19ab95508.zip";
+      download_hash = "022mp6da3wd3plh9y5iplxhsq1yh4xz2xz537sw314yfmqly87lb";
+      meta = with lib;
+      {
+        description = "Run internet speed tests directly from your Steam Deck Game Mode using Cloudflare's global network.";
+        decky_tags = [ "network" "speed" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "decky_clipboard" = buildDeckyPlugin {
+      name = "Decky Clipboard";
+      version = "1.0.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d283bd9a5c35b3fac3788391736a6763f3e8c4615831a7c560c9fa6e6c0950ac.zip";
+      download_hash = "1b2h15n6xyn9c32sfcaqc72fiwv3cxm774c3g31zmcrmbjdbv0yj";
+      meta = with lib;
+      {
+        description = "Share clipboard between Steam Deck and other devices via web interface.";
+        decky_tags = [ "clipboard" "utility" "web" ];
+        platforms = platforms.all;
+      };
+    };
+    "reroll" = buildDeckyPlugin {
+      name = "Reroll";
+      version = "0.2.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/fb573890f5f87553893c08d6cb2fd8eaf87d54ce54383365e65e545634c55b3c.zip";
+      download_hash = "0g2vqls5cm2ywrjk6f2lrra7vy7av0pwpmh87j4m6xgqyn83hmzv";
+      meta = with lib;
+      {
+        description = "A high-performance memory scanning plugin for the Steam Deck. [WARNING: Strictly for offline/single-player use only. Use at your own risk.]";
+        decky_tags = [ "developer" "memory" "tools" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "deckpass" = buildDeckyPlugin {
+      name = "DeckPass";
+      version = "1.1.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4be32fd39ce406e2276b21537c98afc00a8ed1b82a23ff0e01af552352fa48f8.zip";
+      download_hash = "1y28z9926mdg047gy8rap38qw2n0myc7qlr1dcky41p4kk9jzqsb";
+      meta = with lib;
+      {
+        description = "DeckPass is a Decky Plugin to access passwords directly in SteamOS gaming mode. Internally it uses KeePassXC.";
+        decky_tags = [
+          "clipboard"
+          "keepass"
+          "password"
+          "password-manager"
+          "utility"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "steam_status" = buildDeckyPlugin {
+      name = "Steam Status";
+      version = "1.2.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9053308e04a74f44745b45b9f4f50af3673348d367e7b14bacc5677de707ac4e.zip";
+      download_hash = "0kmc0zkpsry5mi5v3rv7sd436rzk1bsz9fa5bds48kx70j730lwh";
+      meta = with lib;
+      {
+        description = "Display Steam Service status, player counts, and service health";
+        decky_tags = [ "monitoring" "status" "steam" ];
+        platforms = platforms.all;
+      };
+    };
+    "alarme" = buildDeckyPlugin {
+      name = "AlarMe";
+      version = "1.6.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/17d4166a9e98979df5fdb07c7eae42317acd54a453d3b82757508f971193c0fe.zip";
+      download_hash = "1zn0jc8rg3shawkvilskliacsyii8ap7wz5hzpsrv5wqkrm1dm0p";
+      meta = with lib;
+      {
+        description = "Advanced alarm and timer with snooze, recurring alarms, Pomodoro mode, and persistent notifications.";
+        decky_tags = [
+          "alarm"
+          "clock"
+          "pomodoro"
+          "productivity"
+          "snooze"
+          "timer"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "decky_localsend" = buildDeckyPlugin {
+      name = "Decky Localsend";
+      version = "0.4.5";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/e271ccb55eb23f918b99a69f79aec905df4c9b2ef7b23bbf4ec1c2d1a6f0c6b7.zip";
+      download_hash = "1dy6y2kd3hn19szkpcpp5sdlrpq5r6p7k7x6k65r2gxjbsswqwg2";
+      meta = with lib;
+      {
+        description = "Use Localsend in gaming mode, including fast copy & paste screenshot and text by using LocalSend Client.";
+        decky_tags = [ "Clipboard" "localsend" "Screenshot" "Text" "transfer" ];
+        platforms = platforms.all;
+      };
+    };
+    "launch_options" = buildDeckyPlugin {
+      name = "Launch Options";
+      version = "1.9.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/381ac8b915402176cf768d1ccc1bc29a6b82ea9255675f0a30c0c81ea5427225.zip";
+      download_hash = "09bj8ajixj606055yrsmjbm84swsq8dwq74dfv7pc8a02nwwh6iq";
+      meta = with lib;
+      {
+        description = "Manage launch options for your games with ease.";
+        decky_tags = [ "launch options" "quality of life" ];
+        platforms = platforms.all;
+      };
+    };
+    "decky_translator" = buildDeckyPlugin {
+      name = "Decky Translator";
+      version = "0.9.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/3def99993c412b669933376b6420e44c68cd1fe9d9baf14b77a1f231242bd7e8.zip";
+      download_hash = "1s6p5cj33wm1fx5z3fnrx4gwss2cwhh68srp6fcncas17jcrkvrx";
+      meta = with lib;
+      {
+        description = "Translate anything on your screen to your language";
+        decky_tags = [ "Translation" ];
+        platforms = platforms.all;
+      };
+    };
+    "quick_user_switcher" = buildDeckyPlugin {
+      name = "Quick User Switcher";
+      version = "1.0.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/187871a139862fc21d70286d8c1b2c2f0f7609604f88fc16415da71c4e56cef9.zip";
+      download_hash = "1yffar71r9sx84bgr22gc04pc3rg5hdqqv98f0fw4bw676hp2y0q";
+      meta = with lib;
+      {
+        description = "Quickly switch between Steam accounts without navigating through menus. Simplifies multi-user Steam Deck usage by allowing instant account switching from the Quick Access Menu.";
+        decky_tags = [ "root" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "shadowdeck" = buildDeckyPlugin {
+      name = "ShadowDeck";
+      version = "1.1.11";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2b97b769a49ac2a45f546090fc96d07e09e146020104d708a0efdad990687f8b.zip";
+      download_hash = "12vzd28dknpgl04df101093f22bys2bgr430aigs9hlslilvg5rb";
+      meta = with lib;
+      {
+        description = "ShadowDeck allows you to access ShadowSocks connection.";
+        decky_tags = [ "network" "proxy" "root" "vpn" ];
+        platforms = platforms.all;
+      };
+    };
+    "games_prefix_manager" = buildDeckyPlugin {
+      name = "Games Prefix Manager";
+      version = "1.0.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/ef8c727943188cad04c63fae7e4e620b8080c07f35dec0c144e99c6166307473.zip";
+      download_hash = "0wvl61k637798k0w1pimgz08100bc977xbizqq2av30q8dwp537g";
+      meta = with lib;
+      {
+        description = "Manage Steam Deck Prefixes, delete orphans, and backup data.";
+        decky_tags = [ "utilities" ];
+        platforms = platforms.all;
+      };
+    };
+    "download_all" = buildDeckyPlugin {
+      name = "Download All";
+      version = "1.1.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/0641231eec139e3231e7b5369d0dbacefd686b52e3f2fffb39384876881408da.zip";
+      download_hash = "1nh82j47cj1q77xzzwp3a9mnizffp86rsdmmwwqk57hkxhg26h86";
+      meta = with lib;
+      {
+        description = "Download All - A plugin that let's the user immediately queue all scheduled downloads to immediately download.";
+        decky_tags = [ "downloads" "queue" ];
+        platforms = platforms.all;
+      };
+    };
+    "suggestme" = buildDeckyPlugin {
+      name = "SuggestMe";
+      version = "1.5.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/248294b5d6b9d5a5d635ce35f4b5185ce59d4e4fd59353e24df4b29d74c2ade4.zip";
+      download_hash = "1r5dq9s9vcpl9pi574ym9x79vraw32sz8dff6pbabmdrsssr90i4";
+      meta = with lib;
+      {
+        description = "Smart game suggestion from your Steam library, native to Steam Deck.";
+        decky_tags = [ "game-library" "recommendations" "steam" "suggestion" ];
+        platforms = platforms.all;
+      };
+    };
+    "non-steam_badges" = buildDeckyPlugin {
+      name = "Non-Steam Badges";
+      version = "0.1.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9c12b21fd02da12f4c37f9aab68d75172a11787d09c3478f15b4fc97e01df131.zip";
+      download_hash = "0cgi3ph9gz5l2n7lghq9gmw12ahpfn6vdapr6x62z89ds0gv44lw";
+      meta = with lib;
+      {
+        description = "A Decky plugin that helps identifying non-Steam games using themed badges";
+        decky_tags = [ "badges" "non-steam" "nonsteam" "ui" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "deck_progress_tracker" = buildDeckyPlugin {
+      name = "Deck Progress Tracker";
+      version = "1.3.6";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/784c59e7e2a344eb6803d00e341c7d5f10d42cea7b60cc4332f4c3687db14fb3.zip";
+      download_hash = "1csgn5ynihzl691wqq3vx8nd842zglf383nh0dlfni53wbkmjk3q";
+      meta = with lib;
+      {
+        description = "Automatic game tagging based on achievements, playtime, and completion time. Track your progress with visual badges in the Steam library. Features 5 intelligent tags: Mastered, Completed, Dropped, In Progress, and Backlog.";
+        decky_tags = [
+          "achievements"
+          "enhancement"
+          "library"
+          "progress-tracking"
+          "statistics"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "deck_shelves" = buildDeckyPlugin {
+      name = "Deck Shelves";
+      version = "2.0.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/b566280ad38fd3ecd584b5b46a855f301539eb9a86063834c64b7045f7063f91.zip";
+      download_hash = "149z0vvlaw2bqqs3h1l6kbmkj59hby2nmd5mhkayrlwgsc52hrmm";
+      meta = with lib;
+      {
+        description = "Inject configurable shelves (Collections / Tabs / Filters) into the Steam Deck Home (library/home).";
+        decky_tags = [
+          "collections"
+          "customization"
+          "filters"
+          "home"
+          "library"
+          "shelves"
+          "tabs"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "decky-clipper" = buildDeckyPlugin {
+      name = "Decky-Clipper";
+      version = "1.0.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d2099f902289e9b4dd7804474b69834e77d0e0a26c676b3087f9126fb7ac9ac0.zip";
+      download_hash = "1h4smjvny4prhwq6nrvclbhd0xsfhdllniq4g3fv9sc94a89y2fj";
+      meta = with lib;
+      {
+        description = "Record your screen even when a game is not running.";
+        decky_tags = [];
+        platforms = platforms.all;
+      };
+    };
+    "decky_proton_launch" = buildDeckyPlugin {
+      name = "Decky Proton Launch";
+      version = "0.9.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/e7b98a7ca8817ef08584ed0828eee8702631af33daccc229075a012eca91f731.zip";
+      download_hash = "0cgpj752w0as0wlw5k6s6fpk29khx3p2h27dhj2z0zl1m1y8mfg7";
+      meta = with lib;
+      {
+        description = "Manage Steam game launch options from Gaming Mode. Set Proton environment variables like PROTON_FSR4_UPGRADE=1 or PROTON_DLSS4_UPGRADE=1 and add wrappers such as MangoHud or GameScope.";
+        decky_tags = [ "command" "launch" "proton" ];
+        platforms = platforms.all;
+      };
+    };
+    "docky" = buildDeckyPlugin {
+      name = "Docky";
+      version = "1.4.13";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/c4f9760724bfdae0581a64252a9504c225f0f9a7fc378b2ade1891e2755aae01.zip";
+      download_hash = "00dfb9sy548qvqm8ndzwlzwz09f20jajl9b439cf1nmz4h3pdyf4";
+      meta = with lib;
+      {
+        description = "Steam Deck automation: run Tasks → Actions → Modes on triggers (dock/undock, AC power, controller connect, resume, startup). Built-in fixes for docked audio, controller order, composition/stretch, and TDP, plus full Sunshine streaming control (integrated or via decky-sunshine).";
+        decky_tags = [ "automation" "dock" "streaming" "sunshine" "triggers" ];
+        platforms = platforms.all;
+      };
+    };
+    "output_manager" = buildDeckyPlugin {
+      name = "Output Manager";
+      version = "1.4.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a13202785b57a91462c431bb14c3fbdcbabab00822a197ea592bc375f20a9972.zip";
+      download_hash = "0wlr1br7bhrbb7m9g89212qbmfnwzg1i9friqii19aapbdw04cm1";
+      meta = with lib;
+      {
+        description = "Switch Steam Gaming Mode's display and audio outputs from the Quick Access Menu.";
+        decky_tags = [ "audio" "display" "outputs" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "ipv6_enabler_plugin" = buildDeckyPlugin {
+      name = "IPv6 Enabler Plugin";
+      version = "0.0.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/0198bdc752ff001ee704a85b15b4d5ad40cf03bdafd0fce67e3c21f01654e36f.zip";
+      download_hash = "0vz3ahbg089wgvkgrl5gpl1wyh5dsns1anx80kkiw07zab3vv601";
+      meta = with lib;
+      {
+        description = "Enable or disable IPv6 on your Steam Deck.";
+        decky_tags = [ "ipv6" "networking" "root" ];
+        platforms = platforms.all;
+      };
+    };
+    "deckyclocker" = buildDeckyPlugin {
+      name = "DeckyClocker";
+      version = "1.0.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/02a08172c878e9fe92c090df07b271190cc3f7d2b2330d05eedb027122fc7b32.zip";
+      download_hash = "0ckvzhi720nvxq2hscxjsbvw630rf6r0gpwhq29gxsbqr1r83802";
+      meta = with lib;
+      {
+        description = "Manually set the system date and time";
+        decky_tags = [ "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "muteonsleep" = buildDeckyPlugin {
+      name = "MuteOnSleep";
+      version = "1.0.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4df068dc0b479a4028c3270bec544dadafe3dea63455ce05926c8dc183350ff9.zip";
+      download_hash = "1y8g6n1w33bcj82wwm9llvgf7bxd9mafq2r7qcl416j71gf6iw2d";
+      meta = with lib;
+      {
+        description = "Automatically sets volume to 0% when Steam Deck wakes from sleep.";
+        decky_tags = [ "audio" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "desktop_apps" = buildDeckyPlugin {
+      name = "Desktop Apps";
+      version = "0.1.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/33fb674993c9b2bd119f0c6118c465e379f166ec1539c8183fcf7580f1d89577.zip";
+      download_hash = "0xwmv3qq0xfg7wcchf8mxikg2yg3cp21hq8ckw8vvcn9jd4ngyrk";
+      meta = with lib;
+      {
+        description = "Opens desktop apps without adding to Steam";
+        decky_tags = [ "applications" "apps" "desktop" "flatpak" ];
+        platforms = platforms.all;
+      };
+    };
+    "mixer" = buildDeckyPlugin {
+      name = "Mixer";
+      version = "0.1.0";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/4b3546170e5fbd5f9afad3b24555498ee51caac7cec9e4c86321b18cdd4b5106.zip";
+      download_hash = "01ji9gfqrc91cg4f9jffqym1rrcf95albcnkzad5zgaz1qblcdab";
+      meta = with lib;
+      {
+        description = "Controls the volume of your applications";
+        decky_tags = [ "audio" "bluetooth" "media" ];
+        platforms = platforms.all;
+      };
+    };
+    "varta" = buildDeckyPlugin {
+      name = "VARTA";
+      version = "1.0.21";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/7c01464c55d895651295b7fae9b6258ddf570bc84ab3265fe9582102b43fa400.zip";
+      download_hash = "00547ys048aqx5gjdcsar05mgpwd4nvfkympjl96b5fqam64c0bw";
+      meta = with lib;
+      {
+        description = "Marks Ukrainian and hostile game developers directly in the Steam Deck UI.";
+        decky_tags = [ "library" "steam" "ukraine" ];
+        platforms = platforms.all;
+      };
+    };
+    "ssh_switch" = buildDeckyPlugin {
+      name = "SSH Switch";
+      version = "0.2.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1f0a62bf005c51ac57bf85cc638e9a0cc0c5fadfe590fe27a3abeed275d0ec01.zip";
+      download_hash = "00gcs1sx5vmblckzx475vzxcbh0cka767k45pxbsqlaw02zn42hz";
+      meta = with lib;
+      {
+        description = "Turn SSH on or off, choose whether it starts at boot, and set your Steam Deck account password.";
+        decky_tags = [ "root" "ssh" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "pixel_buddy" = buildDeckyPlugin {
+      name = "Pixel Buddy";
+      version = "1.0.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/6c4783ad7696a6db9f39062ffa9f96e12df2f901b683bf381415e8204fa1650b.zip";
+      download_hash = "02v5l57j1s0m2hwbz0xn07wz4bg1jsgzlbq676gxp9lnfsnq6ivc";
+      meta = with lib;
+      {
+        description = "Monitor battery and control ANC for your Google Pixel Buds Pro on Steam Deck.";
+        decky_tags = [
+          "anc"
+          "battery"
+          "bluetooth"
+          "buds"
+          "control"
+          "google"
+          "headphones"
+          "monitor"
+          "pixel"
+        ];
+        platforms = platforms.all;
+      };
+    };
+    "activity" = buildDeckyPlugin {
+      name = "Activity";
+      version = "0.0.5";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/a9c36e78927f7a6843c6949bb77636d329735e5fcfb5a330203806af1b5b0dbd.zip";
+      download_hash = "1g8dbcdsy1iq40qa7dfgbxg76afk6rvbg6wlqr1nhykzj9w6xhx9";
+      meta = with lib;
+      {
+        description = "Bring social features to non-Steam games in Steam's interface. View friends' activity, share comments, and see RetroAchievements progress. Optionally share playtime with the PlayTime plugin.";
+        decky_tags = [ "emulation" "non-steam" "social" ];
+        platforms = platforms.all;
+      };
+    };
+    "audio_output_switcher" = buildDeckyPlugin {
+      name = "Audio Output Switcher";
+      version = "1.4.1";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/fae2aa350e6fa8e392a977bddf5bf895accbfb73a2259cd334527a333a4fff74.zip";
+      download_hash = "0x7z9wx36yjj6k9rq9d2fgxwpb4mz1dxzgbpm69f7a3g1qssmqps";
+      meta = with lib;
+      {
+        description = "Switch the default audio output device from the Quick Access Menu — for docks, TVs, headsets and DACs, without going through Settings → Audio. Lists the outputs Steam exposes, switches with one tap, and moves already-playing streams over so audio follows immediately. A handheld with nothing attached has only one output to pick.";
+        decky_tags = [ "audio" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "deckamine" = buildDeckyPlugin {
+      name = "Deckamine";
+      version = "1.0.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/6e4cca8931d8cfc099dac5bc669c60bd29bed2ffd4f7b7e5d6faa44d5f9bece0.zip";
+      download_hash = "1q7ckdglv97ssvjvgxylzz9bwadxc2f6dg65vacw1kyq664wlk3f";
+      meta = with lib;
+      {
+        description = "Animated edge dots respond to motion on Steam Deck (LCD/OLED) and Linux handhelds with an accelerometer (ROG Ally, Legion Go, Ayaneo) and may help reduce motion discomfort while gaming in vehicles.";
+        decky_tags = [
+          "accessibility"
+          "motion"
+          "rog-ally"
+          "steam-deck"
+          "utility"
+        ];
         platforms = platforms.all;
       };
     };
